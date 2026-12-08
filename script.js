@@ -23,7 +23,7 @@ const PAGES = {
       <img class="page-logo" src="assets/SAMd.jpg" alt="S.A.M. Development Logo" />
       <div class="glow-box">
         <h1>S.A.M. Development</h1>
-        <p><b>Welcome to S.A.M. Development!</b> <i>(Simple Automated Modules)</i><br><br><b>Please consider supporting us by adding one of our bots to your servers!</b></p>
+        <p><b>Welcome to S.A.M. Development! <i>(Simple Automated Modules)</i><br><br>Please consider supporting us by adding one of our bots to your servers!</b></p>
       </div>
     `},
   SAM: {
@@ -35,9 +35,28 @@ const PAGES = {
       <img class="page-logo" src="assets/SAM.jpg" alt="S.A.M. Logo" />
       <div class="glow-box">
         <h1>Simple Auto Mod</h1>
-        <p><b>Simple Auto Mod, <i>(aka S.A.M.)</i> is our first bot that we created. SAM is a moderation bot, and are capable of executing all sorts of commands. Although SAM is for moderation, they have some fun commands in there as well!</b></p>
+        <p><b>Simple Auto Mod, <i>(aka S.A.M.)</i> is our first bot that we created. SAM is a moderation bot, and are capable of executing all sorts of commands. SAM is the backbone of our bot ecosystem, many of our bots automatically integrate with SAM's existing functionality, such as SAM's custom role hierarchy for example.</b></p>
         <div class="btn-group">
           <a class="discord-tile" href="https://discord.com/oauth2/authorize?client_id=1481805991182864394" target="_blank" rel="noopener noreferrer">
+            <img src="assets/Discord.png" alt="Discord Logo" />
+            <span>Authorize<br>App</span>
+          </a>
+        </div>
+      </div>
+    `
+  },
+  ROSE: {
+    title: "Roleplay Operations Social Events",
+    icon: "assets/ROSE.png",
+    dotColor: parseColor("#FF95B9"),
+    lineColor: parseColor("#F96DB3"),
+    html: `
+      <img class="page-logo" src="assets/ROSE.jpg" alt="R.O.S.E. Logo" />
+      <div class="glow-box">
+        <h1>Roleplay Operations Social Events</h1>
+        <p><b>Roleplay Operations Social Events, <i>(aka R.O.S.E.)</i> is a great addition to our bot ecosystem, they allow users to engage in roleplay scenarios and social interactions both in and out of the Discord server. ROSE is our first bot that features the ability to be added to a users profile to be used anywhere in Discord!</b></p>
+        <div class="btn-group">
+          <a class="discord-tile" href="https://discord.com/oauth2/authorize?client_id=1570955525779095592" target="_blank" rel="noopener noreferrer">
             <img src="assets/Discord.png" alt="Discord Logo" />
             <span>Authorize<br>App</span>
           </a>
