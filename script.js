@@ -100,6 +100,34 @@ function renderPage() {
 window.addEventListener("hashchange", renderPage);
 renderPage();
 
+const menuToggle = document.querySelector(".menu-toggle");
+const siteNavigation = document.getElementById("site-navigation");
+
+function closeNavigation() {
+  siteNavigation.classList.remove("is-open");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Open navigation menu");
+}
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = siteNavigation.classList.toggle("is-open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+});
+
+siteNavigation.addEventListener("click", event => {
+  if (event.target.closest("a")) {
+    closeNavigation();
+  }
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && siteNavigation.classList.contains("is-open")) {
+    closeNavigation();
+    menuToggle.focus();
+  }
+});
+
 // ==========================================
 // CANVAS & GLIDING GRID SETTINGS
 // ==========================================
